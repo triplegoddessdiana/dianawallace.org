@@ -21,10 +21,16 @@ export const metadata: Metadata = {
     type: "article",
     images: ["/covers/the-poet-who-forgot-her-name.jpg"],
   },
+  twitter: {
+    card: "summary_large_image",
+    site: "@DianaWallace888",
+    creator: "@DianaWallace888",
+    images: ["/covers/the-poet-who-forgot-her-name.jpg"],
+  },
 };
 
 export default function TraumaPoetryGuide() {
-  const url = "https://dianawallace.org/guides/poetry-for-healing-after-trauma";
+  const url = "https://www.dianawallace.org/guides/poetry-for-healing-after-trauma";
   return (
     <article>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
@@ -32,12 +38,12 @@ export default function TraumaPoetryGuide() {
         "@type": "Article",
         headline: "Poetry for Healing After Trauma: A Reading Guide",
         description: "A grounded reading guide for trauma survivors seeking poetry about survival, identity, voice, and return.",
-        author: { "@type": "Person", name: "Diana Wallace", url: "https://dianawallace.org" },
+        author: { "@type": "Person", name: "Diana Wallace", url: "https://www.dianawallace.org" },
         datePublished: "2026-09-28",
         dateModified: "2026-09-28",
         mainEntityOfPage: url,
         about: ["Trauma recovery", "Healing poetry", "Identity", "Emotional survival"],
-        mentions: { "@type": "Book", name: "The Poet Who Forgot Her Name", isbn: "9798241723536", url: "https://dianawallace.org/books/the-poet-who-forgot-her-name" },
+        mentions: { "@type": "Book", name: "The Poet Who Forgot Her Name", isbn: "9798241723536", url: "https://www.dianawallace.org/books/the-poet-who-forgot-her-name" },
       }) }} />
       <h1>Poetry for Healing After Trauma</h1>
       <div className="prose">

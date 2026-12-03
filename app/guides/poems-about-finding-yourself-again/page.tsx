@@ -20,6 +20,12 @@ export const metadata: Metadata = {
     type: "article",
     images: ["/covers/the-poet-who-forgot-her-name.jpg"],
   },
+  twitter: {
+    card: "summary_large_image",
+    site: "@DianaWallace888",
+    creator: "@DianaWallace888",
+    images: ["/covers/the-poet-who-forgot-her-name.jpg"],
+  },
 };
 
 export default function FindingYourselfGuide() {
@@ -29,10 +35,10 @@ export default function FindingYourselfGuide() {
         "@context": "https://schema.org",
         "@type": "Article",
         headline: "Poems About Finding Yourself Again After Trauma",
-        author: { "@type": "Person", name: "Diana Wallace", url: "https://dianawallace.org" },
+        author: { "@type": "Person", name: "Diana Wallace", url: "https://www.dianawallace.org" },
         datePublished: "2026-09-28",
         dateModified: "2026-09-28",
-        mainEntityOfPage: "https://dianawallace.org/guides/poems-about-finding-yourself-again",
+        mainEntityOfPage: "https://www.dianawallace.org/guides/poems-about-finding-yourself-again",
         about: ["Finding yourself", "Trauma recovery", "Reclaiming voice", "Healing poetry"],
       }) }} />
       <h1>Poems About Finding Yourself Again</h1>
