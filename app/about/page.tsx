@@ -69,7 +69,6 @@ export default function AboutPage() {
             relationship between humans and non-human life. That work remains collected as{" "}
             <Link href="/need-more-wildlife">Need More Wildlife</Link>.
           </div>
-          <div className="quiet">I also founded Aliholly.</div>
           <figure className="signature">
             <Image
               src="/about/diana-wallace-signature.png"
