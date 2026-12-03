@@ -3,10 +3,7 @@
 import { useState } from "react";
 import { POET_EMAIL } from "@/app/lib/site";
 
-/**
- * TODO: Connect a real email provider.
- * There is no mailing list yet. This form only opens a mailto to Diana.
- */
+/** Opens a note to Diana. A mailing list can replace this later. */
 export default function LetterForm() {
   const [email, setEmail] = useState("");
 
