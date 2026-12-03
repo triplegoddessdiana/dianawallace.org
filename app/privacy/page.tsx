@@ -18,8 +18,8 @@ export default function PrivacyPage() {
         choose to share.
       </p>
       <p>
-        The new-poems form on the home page is not connected to a mailing list. It opens an
-        email to Diana. This site does not store the address you type.
+        Asking for new poems opens an email to me. This site does not store the address
+        you type.
       </p>
     </>
   );

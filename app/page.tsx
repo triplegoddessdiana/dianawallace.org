@@ -131,8 +131,7 @@ export default function HomePage() {
         </p>
         <LetterForm />
         <p className="letter-note">
-          Placeholder — no mailing list is connected yet. Sending this opens an email to
-          Diana.
+          Pressing send opens a short note to me, and I’ll add you to my letters by hand.
         </p>
       </section>
     </>
