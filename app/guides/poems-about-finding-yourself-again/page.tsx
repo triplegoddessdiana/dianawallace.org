@@ -1,3 +1,4 @@
+import JsonLd from "@/app/components/JsonLd";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
 export default function FindingYourselfGuide() {
   return (
     <article>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+      <JsonLd data={{
         "@context": "https://schema.org",
         "@type": "Article",
         headline: "Poems About Finding Yourself Again After Trauma",
@@ -40,7 +41,7 @@ export default function FindingYourselfGuide() {
         dateModified: "2026-09-28",
         mainEntityOfPage: "https://www.dianawallace.org/guides/poems-about-finding-yourself-again",
         about: ["Finding yourself", "Trauma recovery", "Reclaiming voice", "Healing poetry"],
-      }) }} />
+      }} />
       <h1>Poems About Finding Yourself Again</h1>
       <div className="prose">
         <p>

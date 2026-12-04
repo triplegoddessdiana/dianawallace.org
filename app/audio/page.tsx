@@ -1,3 +1,4 @@
+import JsonLd from "@/app/components/JsonLd";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -39,8 +40,8 @@ export default function AudioPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(podcast) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbs) }} />
+      <JsonLd data={podcast} />
+      <JsonLd data={crumbs} />
 
       <header className="page-intro">
         <div className="eyebrow">Audio</div>

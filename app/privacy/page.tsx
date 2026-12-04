@@ -21,6 +21,20 @@ export default function PrivacyPage() {
         Asking for new poems opens an email to me. This site does not store the address
         you type.
       </p>
+      <p>
+        There are no accounts, no analytics, and no advertising trackers. The type on
+        these pages is stored with the site. It is not loaded from another company.
+      </p>
+      <p>
+        Links to Amazon, Spotify, Apple Podcasts, and YouTube leave this site when you
+        follow them. The player on the page for <em>The Girl Returns</em> is Spotify’s
+        player, shown inside the page. Spotify then handles that player under its own
+        terms.
+      </p>
+      <p>
+        A short note on how the site is locked down lives on the{" "}
+        <a href="/security">security</a> page.
+      </p>
     </>
   );
 }

@@ -1,27 +1,38 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Cormorant_SC, Jost } from "next/font/google";
+import localFont from "next/font/local";
+import { connection } from "next/server";
 import "./globals.css";
+import JsonLd from "./components/JsonLd";
 import SiteChrome from "./components/SiteChrome";
 import { SHARE_ALT, SHARE_IMAGE, SITE_URL } from "./lib/site";
 
-const serif = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  style: ["normal", "italic"],
+const serif = localFont({
+  src: [
+    {
+      path: "./fonts/cormorant-garamond.woff2",
+      weight: "300 700",
+      style: "normal",
+    },
+    {
+      path: "./fonts/cormorant-garamond-italic.woff2",
+      weight: "300 700",
+      style: "italic",
+    },
+  ],
   variable: "--font-serif",
   display: "swap",
 });
 
-const smallCaps = Cormorant_SC({
-  subsets: ["latin"],
-  weight: ["500"],
+const smallCaps = localFont({
+  src: "./fonts/cormorant-sc.woff2",
+  weight: "500",
   variable: "--font-sc",
   display: "swap",
 });
 
-const sans = Jost({
-  subsets: ["latin"],
-  weight: ["400", "500"],
+const sans = localFont({
+  src: "./fonts/jost.woff2",
+  weight: "300 700",
   variable: "--font-sans",
   display: "swap",
 });
@@ -75,11 +86,13 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  await connection();
+
   const person = {
     "@context": "https://schema.org",
     "@type": "Person",
@@ -109,14 +122,8 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${serif.variable} ${smallCaps.variable} ${sans.variable}`}>
       <body>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(person) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(website) }}
-        />
+        <JsonLd data={person} />
+        <JsonLd data={website} />
         <SiteChrome>{children}</SiteChrome>
       </body>
     </html>

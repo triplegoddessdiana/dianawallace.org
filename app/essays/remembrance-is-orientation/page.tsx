@@ -1,3 +1,4 @@
+import JsonLd from "@/app/components/JsonLd";
 import Link from "next/link";
 import { essayMetadata } from "../essayMetadata";
 
@@ -10,10 +11,7 @@ export const metadata = essayMetadata({
 export default function RemembranceIsOrientationPage() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
+      <JsonLd data={{
             "@context": "https://schema.org",
             "@type": "Article",
             headline: "Remembrance Is Orientation",
@@ -29,9 +27,7 @@ export default function RemembranceIsOrientationPage() {
               "@id":
                 "https://www.dianawallace.org/essays/remembrance-is-orientation",
             },
-          }),
-        }}
-      />
+          }} />
 
       <h1 data-redundant="true">Remembrance Is Orientation</h1>
 

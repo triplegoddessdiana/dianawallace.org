@@ -1,3 +1,4 @@
+import JsonLd from "@/app/components/JsonLd";
 import Link from "next/link";
 import { essayMetadata } from "../essayMetadata";
 
@@ -10,10 +11,7 @@ export const metadata = essayMetadata({
 export default function TheCostOfConveniencePage() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
+      <JsonLd data={{
             "@context": "https://schema.org",
             "@type": "Article",
             headline: "The Cost of Convenience",
@@ -28,9 +26,7 @@ export default function TheCostOfConveniencePage() {
               "@type": "WebPage",
               "@id": "https://www.dianawallace.org/essays/the-cost-of-convenience",
             },
-          }),
-        }}
-      />
+          }} />
 
       <h1 data-redundant="true">The Cost of Convenience</h1>
 

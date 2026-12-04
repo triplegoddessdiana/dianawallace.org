@@ -1,3 +1,4 @@
+import JsonLd from "@/app/components/JsonLd";
 import Image from "next/image";
 import { AlsoBy } from "@/app/components/BookTrio";
 import { SITE_URL, pageMetadata } from "@/app/lib/site";
@@ -40,8 +41,8 @@ export default function FireHorsePage() {
 
   return (
     <article>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(bookLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbs) }} />
+      <JsonLd data={bookLd} />
+      <JsonLd data={crumbs} />
 
       <header className="book-hero">
         <div className="plate">

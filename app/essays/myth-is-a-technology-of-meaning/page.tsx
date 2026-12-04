@@ -1,3 +1,4 @@
+import JsonLd from "@/app/components/JsonLd";
 import Link from "next/link";
 import { essayMetadata } from "../essayMetadata";
 
@@ -10,10 +11,7 @@ export const metadata = essayMetadata({
 export default function MythIsATechnologyOfMeaningPage() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
+      <JsonLd data={{
             "@context": "https://schema.org",
             "@type": "Article",
             headline: "Myth Is a Technology of Meaning",
@@ -29,9 +27,7 @@ export default function MythIsATechnologyOfMeaningPage() {
               "@id":
                 "https://www.dianawallace.org/essays/myth-is-a-technology-of-meaning",
             },
-          }),
-        }}
-      />
+          }} />
 
       <h1 data-redundant="true">Myth Is a Technology of Meaning</h1>
 

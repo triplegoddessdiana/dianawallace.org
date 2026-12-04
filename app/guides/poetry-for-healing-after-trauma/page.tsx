@@ -1,3 +1,4 @@
+import JsonLd from "@/app/components/JsonLd";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -33,7 +34,7 @@ export default function TraumaPoetryGuide() {
   const url = "https://www.dianawallace.org/guides/poetry-for-healing-after-trauma";
   return (
     <article>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+      <JsonLd data={{
         "@context": "https://schema.org",
         "@type": "Article",
         headline: "Poetry for Healing After Trauma: A Reading Guide",
@@ -44,7 +45,7 @@ export default function TraumaPoetryGuide() {
         mainEntityOfPage: url,
         about: ["Trauma recovery", "Healing poetry", "Identity", "Emotional survival"],
         mentions: { "@type": "Book", name: "The Poet Who Forgot Her Name", isbn: "9798241723536", url: "https://www.dianawallace.org/books/the-poet-who-forgot-her-name" },
-      }) }} />
+      }} />
       <h1>Poetry for Healing After Trauma</h1>
       <div className="prose">
         <p>

@@ -1,3 +1,4 @@
+import JsonLd from "@/app/components/JsonLd";
 import Image from "next/image";
 import Link from "next/link";
 import AuthorPortrait from "@/app/components/AuthorPortrait";
@@ -29,10 +30,7 @@ export default function AboutPage() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(person) }}
-      />
+      <JsonLd data={person} />
       <section className="about">
         <AuthorPortrait priority />
         <div>
