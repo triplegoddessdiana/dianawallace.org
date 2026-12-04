@@ -1,3 +1,4 @@
+import JsonLd from "@/app/components/JsonLd";
 import Link from "next/link";
 import { essayMetadata } from "../essayMetadata";
 
@@ -10,10 +11,7 @@ export const metadata = essayMetadata({
 export default function TheAutomationOfSpeechPage() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
+      <JsonLd data={{
             "@context": "https://schema.org",
             "@type": "Article",
             headline: "The Automation of Speech",
@@ -29,9 +27,7 @@ export default function TheAutomationOfSpeechPage() {
               "@id":
                 "https://www.dianawallace.org/essays/the-automation-of-speech",
             },
-          }),
-        }}
-      />
+          }} />
 
       <h1 data-redundant="true">The Automation of Speech</h1>
 

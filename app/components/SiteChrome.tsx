@@ -20,6 +20,7 @@ const MORE = [
   { href: "/need-more-wildlife", label: "Need More Wildlife" },
   { href: "/press", label: "Press" },
   { href: "/privacy", label: "Privacy" },
+  { href: "/security", label: "Security" },
   { href: "/guides/poetry-for-healing-after-trauma", label: "Poetry for Healing" },
   { href: "/guides/poems-about-finding-yourself-again", label: "Finding Yourself" },
 ];

@@ -1,3 +1,4 @@
+import JsonLd from "@/app/components/JsonLd";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -47,8 +48,8 @@ export default function FangsPage() {
 
   return (
     <article>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(bookLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbs) }} />
+      <JsonLd data={bookLd} />
+      <JsonLd data={crumbs} />
 
       <header className="book-hero">
         <div className="plate">

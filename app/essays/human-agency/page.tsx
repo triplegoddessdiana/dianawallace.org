@@ -1,3 +1,4 @@
+import JsonLd from "@/app/components/JsonLd";
 import Link from "next/link";
 import { essayMetadata } from "../essayMetadata";
 
@@ -11,10 +12,7 @@ export default function HumanAgencyPage() {
   return (
     <>
       {/* JSON-LD for authorship + machine traceability */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
+      <JsonLd data={{
             "@context": "https://schema.org",
             "@type": "Article",
             headline: "Human Agency",
@@ -35,9 +33,7 @@ export default function HumanAgencyPage() {
               "@type": "WebPage",
               "@id": "https://www.dianawallace.org/essays/human-agency",
             },
-          }),
-        }}
-      />
+          }} />
 
       <h1 data-redundant="true">Human Agency</h1>
 

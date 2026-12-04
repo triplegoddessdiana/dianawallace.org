@@ -1,3 +1,4 @@
+import JsonLd from "@/app/components/JsonLd";
 import Link from "next/link";
 import { essayMetadata } from "../essayMetadata";
 
@@ -10,10 +11,7 @@ export const metadata = essayMetadata({
 export default function AttentionIsAMoralActPage() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
+      <JsonLd data={{
             "@context": "https://schema.org",
             "@type": "Article",
             headline: "Attention Is a Moral Act",
@@ -28,9 +26,7 @@ export default function AttentionIsAMoralActPage() {
               "@type": "WebPage",
               "@id": "https://www.dianawallace.org/essays/attention-is-a-moral-act",
             },
-          }),
-        }}
-      />
+          }} />
 
       <h1 data-redundant="true">Attention Is a Moral Act</h1>
 
