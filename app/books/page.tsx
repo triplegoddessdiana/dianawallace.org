@@ -4,7 +4,7 @@ import { pageMetadata } from "@/app/lib/site";
 export const metadata = pageMetadata({
   title: "Books",
   description:
-    "Three books by Diana Wallace: The Poet Who Forgot Her Name (2025), The Girl Who Grew Fangs (2026, fifty-one poems), and Year of the Fire Horse, coming soon.",
+    "Three books by Diana Wallace: The Poet Who Forgot Her Name (2025), The Girl Who Grew Fangs (2026, fifty-one poems), and Fire Horse, coming soon.",
   path: "/books",
 });
 

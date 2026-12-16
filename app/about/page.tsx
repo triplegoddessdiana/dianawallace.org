@@ -24,7 +24,7 @@ export default function AboutPage() {
     works: [
       { "@type": "Book", name: "The Poet Who Forgot Her Name" },
       { "@type": "Book", name: "The Girl Who Grew Fangs" },
-      { "@type": "Book", name: "Year of the Fire Horse" },
+      { "@type": "Book", name: "Fire Horse" },
     ],
   };
 
@@ -53,8 +53,8 @@ export default function AboutPage() {
               <em>The Girl Who Grew Fangs</em>
             </Link>
             , and{" "}
-            <Link href="/books/year-of-the-fire-horse">
-              <em>Year of the Fire Horse</em>
+            <Link href="/books/fire-horse">
+              <em>Fire Horse</em>
             </Link>
             .
           </p>

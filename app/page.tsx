@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   ...pageMetadata({
     title: "Diana Wallace — Poet",
     description:
-      "Poems for the woman who forgot her name, grew fangs, and walked through fire. The Poet Who Forgot Her Name, The Girl Who Grew Fangs, and Year of the Fire Horse.",
+      "Poems for the woman who forgot her name, grew fangs, and walked through fire. The Poet Who Forgot Her Name, The Girl Who Grew Fangs, and Fire Horse.",
     path: "/",
   }),
   title: { absolute: "Diana Wallace — Poet" },
@@ -28,8 +28,8 @@ export default function HomePage() {
           <div className="clear" />
           <p className="attr">
             from the dedication to{" "}
-            <Link href="/books/year-of-the-fire-horse">
-              <em>Year of the Fire Horse</em>
+            <Link href="/books/fire-horse">
+              <em>Fire Horse</em>
             </Link>
           </p>
           <p className="lede">
@@ -127,7 +127,7 @@ export default function HomePage() {
         </h2>
         <p>
           New poems and book news by email, including first word when{" "}
-          <i>Year of the Fire Horse</i> is out.
+          <i>Fire Horse</i> is out.
         </p>
         <LetterForm />
         <p className="letter-note">

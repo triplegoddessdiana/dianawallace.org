@@ -21,6 +21,15 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+  async redirects() {
+    return [
+      {
+        source: "/books/year-of-the-fire-horse",
+        destination: "/books/fire-horse",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;
