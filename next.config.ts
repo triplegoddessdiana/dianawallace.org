@@ -28,6 +28,11 @@ const nextConfig: NextConfig = {
         destination: "/books/fire-horse",
         permanent: true,
       },
+      {
+        source: "/covers/year-of-the-fire-horse.jpg",
+        destination: "/covers/fire-horse.jpg",
+        permanent: true,
+      },
     ];
   },
 };

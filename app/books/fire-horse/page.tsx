@@ -11,8 +11,8 @@ export const metadata = pageMetadata({
   description:
     "Fire Horse: A Book of Crossing Into Open Country, by Diana Wallace. For the woman who walked through fire. Coming soon.",
   path: PATH,
-  image: "/covers/year-of-the-fire-horse.jpg",
-  imageAlt: "Cover of Fire Horse by Diana Wallace",
+  image: "/covers/fire-horse.jpg",
+  imageAlt: "Cover of Fire Horse by Diana Wallace. The cover says FIRE HORSE.",
   ogType: "book",
 });
 
@@ -26,7 +26,7 @@ export default function FireHorsePage() {
     description: "For the woman who walked through fire. Coming soon.",
     genre: "Poetry",
     inLanguage: "en",
-    image: `${SITE_URL}/covers/year-of-the-fire-horse.jpg`,
+    image: `${SITE_URL}/covers/fire-horse.jpg`,
   };
 
   const crumbs = {
@@ -47,8 +47,8 @@ export default function FireHorsePage() {
       <header className="book-hero">
         <div className="plate">
           <Image
-            src="/covers/year-of-the-fire-horse.jpg"
-            alt="Cover of Fire Horse by Diana Wallace"
+            src="/covers/fire-horse.jpg"
+            alt="Cover of Fire Horse by Diana Wallace. The cover says FIRE HORSE."
             width={800}
             height={1200}
             priority
