@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     template: "%s · Diana Wallace",
   },
   description:
-    "Diana Wallace is a poet. Author of The Poet Who Forgot Her Name, The Girl Who Grew Fangs, and Year of the Fire Horse, and host of the Expect Nothing podcast.",
+    "Diana Wallace is a poet. Author of The Poet Who Forgot Her Name, The Girl Who Grew Fangs, and Fire Horse, and host of the Expect Nothing podcast.",
   keywords: [
     "Diana Wallace",
     "Diana Wallace poet",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     "Diana Wallace books",
     "The Poet Who Forgot Her Name",
     "The Girl Who Grew Fangs",
-    "Year of the Fire Horse",
+    "Fire Horse",
     "Expect Nothing podcast",
     "poetry",
   ],
@@ -105,7 +105,7 @@ export default async function RootLayout({
     ],
     jobTitle: "Poet",
     description:
-      "Poet and author of The Poet Who Forgot Her Name, The Girl Who Grew Fangs, and Year of the Fire Horse. Host of the Expect Nothing podcast.",
+      "Poet and author of The Poet Who Forgot Her Name, The Girl Who Grew Fangs, and Fire Horse. Host of the Expect Nothing podcast.",
     knowsAbout: ["Poetry", "Essays", "Spoken word"],
   };
 

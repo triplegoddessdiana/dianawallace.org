@@ -21,6 +21,20 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+  async redirects() {
+    return [
+      {
+        source: "/books/year-of-the-fire-horse",
+        destination: "/books/fire-horse",
+        permanent: true,
+      },
+      {
+        source: "/covers/year-of-the-fire-horse.jpg",
+        destination: "/covers/fire-horse.jpg",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

@@ -3,16 +3,16 @@ import Image from "next/image";
 import { AlsoBy } from "@/app/components/BookTrio";
 import { SITE_URL, pageMetadata } from "@/app/lib/site";
 
-const PATH = "/books/year-of-the-fire-horse";
+const PATH = "/books/fire-horse";
 const PAGE = `${SITE_URL}${PATH}`;
 
 export const metadata = pageMetadata({
-  title: "Year of the Fire Horse",
+  title: "Fire Horse",
   description:
-    "Year of the Fire Horse: A Book of Crossing Into Open Country, by Diana Wallace. For the woman who walked through fire. Coming soon.",
+    "Fire Horse: A Book of Crossing Into Open Country, by Diana Wallace. For the woman who walked through fire. Coming soon.",
   path: PATH,
-  image: "/covers/year-of-the-fire-horse.jpg",
-  imageAlt: "Cover of Year of the Fire Horse by Diana Wallace",
+  image: "/covers/fire-horse.jpg",
+  imageAlt: "Cover of Fire Horse by Diana Wallace. The cover says FIRE HORSE.",
   ogType: "book",
 });
 
@@ -20,13 +20,13 @@ export default function FireHorsePage() {
   const bookLd = {
     "@context": "https://schema.org",
     "@type": "Book",
-    name: "Year of the Fire Horse: A Book of Crossing Into Open Country",
+    name: "Fire Horse: A Book of Crossing Into Open Country",
     url: PAGE,
     author: { "@type": "Person", name: "Diana Wallace", url: SITE_URL },
     description: "For the woman who walked through fire. Coming soon.",
     genre: "Poetry",
     inLanguage: "en",
-    image: `${SITE_URL}/covers/year-of-the-fire-horse.jpg`,
+    image: `${SITE_URL}/covers/fire-horse.jpg`,
   };
 
   const crumbs = {
@@ -35,7 +35,7 @@ export default function FireHorsePage() {
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
       { "@type": "ListItem", position: 2, name: "Books", item: `${SITE_URL}/books` },
-      { "@type": "ListItem", position: 3, name: "Year of the Fire Horse", item: PAGE },
+      { "@type": "ListItem", position: 3, name: "Fire Horse", item: PAGE },
     ],
   };
 
@@ -47,8 +47,8 @@ export default function FireHorsePage() {
       <header className="book-hero">
         <div className="plate">
           <Image
-            src="/covers/year-of-the-fire-horse.jpg"
-            alt="Cover of Year of the Fire Horse by Diana Wallace"
+            src="/covers/fire-horse.jpg"
+            alt="Cover of Fire Horse by Diana Wallace. The cover says FIRE HORSE."
             width={800}
             height={1200}
             priority
@@ -58,7 +58,7 @@ export default function FireHorsePage() {
         <div>
           <div className="eyebrow">III · Coming soon</div>
           <h1>
-            Year of the <em>Fire Horse</em>
+            Fire <em>Horse</em>
           </h1>
           <p className="sub">A Book of Crossing Into Open Country</p>
           <p className="lede">For the woman who walked through fire.</p>

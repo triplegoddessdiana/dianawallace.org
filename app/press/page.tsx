@@ -4,7 +4,7 @@ import { POET_EMAIL, PRESS_EMAIL, pageMetadata } from "@/app/lib/site";
 export const metadata = pageMetadata({
   title: "Press",
   description:
-    "Press inquiries for Diana Wallace, poet and author of The Poet Who Forgot Her Name, The Girl Who Grew Fangs, and Year of the Fire Horse.",
+    "Press inquiries for Diana Wallace, poet and author of The Poet Who Forgot Her Name, The Girl Who Grew Fangs, and Fire Horse.",
   path: "/press",
 });
 
@@ -17,7 +17,7 @@ export default function PressPage() {
       </header>
       <p>
         Diana Wallace is a poet — author of <em>The Poet Who Forgot Her Name</em>,{" "}
-        <em>The Girl Who Grew Fangs</em>, and the forthcoming <em>Year of the Fire Horse</em>{" "}
+        <em>The Girl Who Grew Fangs</em>, and the forthcoming <em>Fire Horse</em>{" "}
         — and the host of <Link href="/audio">Expect Nothing</Link>, a spoken audio series.
         Her essays on human agency, attention, and meaning are collected at{" "}
         <Link href="/essays">www.dianawallace.org/essays</Link>.

@@ -29,7 +29,7 @@ export default function WorkPage() {
         <Link href="/books">The books</Link> — poetry tracing an arc from forgetting to
         remembering to returning. <em>The Poet Who Forgot Her Name</em> (2025) and{" "}
         <em>The Girl Who Grew Fangs</em> (2026) are published.{" "}
-        <em>Year of the Fire Horse</em> is still to come.
+        <em>Fire Horse</em> is still to come.
       </p>
 
       <h2>Essays</h2>

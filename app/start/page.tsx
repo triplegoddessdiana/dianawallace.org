@@ -4,7 +4,7 @@ import { FANGS_AMAZON, POET_AMAZON, pageMetadata } from "@/app/lib/site";
 export const metadata = pageMetadata({
   title: "Start Here",
   description:
-    "New to Diana Wallace? Begin with the books — The Poet Who Forgot Her Name and The Girl Who Grew Fangs. Year of the Fire Horse is still to come.",
+    "New to Diana Wallace? Begin with the books — The Poet Who Forgot Her Name and The Girl Who Grew Fangs. Fire Horse is still to come.",
   path: "/start",
 });
 
@@ -28,7 +28,7 @@ export default function StartHerePage() {
           Begin with the books. Two are published:{" "}
           <Link href="/books/the-poet-who-forgot-her-name">The Poet Who Forgot Her Name</Link>{" "}
           and <Link href="/books/the-girl-who-grew-fangs">The Girl Who Grew Fangs</Link>.{" "}
-          <Link href="/books/year-of-the-fire-horse">Year of the Fire Horse</Link> is still
+          <Link href="/books/fire-horse">Fire Horse</Link> is still
           to come.
         </p>
         <p>
